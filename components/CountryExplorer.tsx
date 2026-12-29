@@ -33,7 +33,7 @@ export default function CountryExplorer({ countries }: { countries: Country[] })
         </select>
       </div>
 
-      <p aria-live="polite">{visible.length ? `${visible.length} países` : "Ningún país coincide con tu búsqueda."}</p>
+      <p aria-live="polite">{visible.length ? `${visible.length} ${visible.length === 1 ? "país" : "países"}` : "Ningún país coincide con tu búsqueda."}</p>
 
       <ul>
         {visible.map((c) => (
